@@ -1,0 +1,11 @@
+{
+  "name": "nourax-app",
+  "version": "1.0.0",
+  "description": "NouraX.IO multi‑page static site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
